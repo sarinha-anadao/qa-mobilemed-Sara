@@ -1,0 +1,14 @@
+{
+  "usuarioValido": {
+    "email": "adm@gmail.com",
+    "senha": "muka123"
+  },
+  "usuarioSenhaInvalida": {
+    "email": "adm@gmail.com",
+    "senha": "senhaErrada123"
+  },
+  "paciente": {
+    "nome": "Paciente Cypress",
+    "documento": "12345678901"
+  }
+}
